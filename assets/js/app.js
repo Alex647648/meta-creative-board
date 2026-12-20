@@ -366,7 +366,8 @@ function resolveImg(name) {
   name = name.replace(/^附件\//, "");
   if (/^mock-/.test(name)) return "media/mocks/" + name;
   if (/^\d\d-[a-z-]+-\d+\.(jpg|png)$/.test(name)) return (/\d{10,}\.png$/.test(name) ? "media/ads/" : "media/frames/") + name;
-  if (/^(图\d|SOP)/.test(name)) return "media/method/" + name;
+  const METHOD = {"图1_全链路总览.png": "fig1-overview.png", "图2_选品漏斗.png": "fig2-funnel.png", "图3_广告脚本结构.png": "fig3-script.png", "图4_测试账户结构.png": "fig4-account.png", "图5_14天测试时间表.png": "fig5-timeline.png", "图6_测试判定决策树.png": "fig6-decision.png", "图7_扩量路径.png": "fig7-scaling.png", "SOP全流程泳道图.png": "sop-swimlane.png", "SOP纵向流程图.svg": "sop-vertical.svg"};
+  if (METHOD[name]) return "media/method/" + METHOD[name];
   return null;
 }
 function findDoc(name) {

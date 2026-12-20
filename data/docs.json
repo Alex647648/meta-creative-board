@@ -1,321 +1,321 @@
 [
  {
-  "slug": "00-总览",
+  "slug": "s00",
   "title": "00 总览",
   "group": "创意体系",
-  "path": "docs/system/00-总览.md"
+  "path": "docs/system/s00.md"
  },
  {
-  "slug": "01-视频内容整理",
+  "slug": "s01",
   "title": "01 视频内容整理",
   "group": "创意体系",
-  "path": "docs/system/01-视频内容整理.md"
+  "path": "docs/system/s01.md"
  },
  {
-  "slug": "02-分级总表",
+  "slug": "s02",
   "title": "02 分级总表",
   "group": "创意体系",
-  "path": "docs/system/02-分级总表.md"
+  "path": "docs/system/s02.md"
  },
  {
-  "slug": "03-广告体系与参考结构",
+  "slug": "s03",
   "title": "03 广告体系与参考结构",
   "group": "创意体系",
-  "path": "docs/system/03-广告体系与参考结构.md"
+  "path": "docs/system/s03.md"
  },
  {
-  "slug": "05-参考样本索引",
+  "slug": "s05",
   "title": "05 参考样本索引",
   "group": "创意体系",
-  "path": "docs/system/05-参考样本索引.md"
+  "path": "docs/system/s05.md"
  },
  {
-  "slug": "01-AI-动画广告",
+  "slug": "f01",
   "title": "01 AI 动画广告",
   "group": "格式卡片",
-  "path": "docs/formats/01-AI-动画广告.md"
+  "path": "docs/formats/f01.md"
  },
  {
-  "slug": "02-素人调查广告",
+  "slug": "f02",
   "title": "02 素人调查广告",
   "group": "格式卡片",
-  "path": "docs/formats/02-素人调查广告.md"
+  "path": "docs/formats/f02.md"
  },
  {
-  "slug": "03-TikTok-情书式广告",
+  "slug": "f03",
   "title": "03 TikTok 情书式广告",
   "group": "格式卡片",
-  "path": "docs/formats/03-TikTok-情书式广告.md"
+  "path": "docs/formats/f03.md"
  },
  {
-  "slug": "04-短剧式广告",
+  "slug": "f04",
   "title": "04 短剧式广告",
   "group": "格式卡片",
-  "path": "docs/formats/04-短剧式广告.md"
+  "path": "docs/formats/f04.md"
  },
  {
-  "slug": "05-话痨口播广告",
+  "slug": "f05",
   "title": "05 话痨口播广告",
   "group": "格式卡片",
-  "path": "docs/formats/05-话痨口播广告.md"
+  "path": "docs/formats/f05.md"
  },
  {
-  "slug": "06-大卫对抗巨人广告",
+  "slug": "f06",
   "title": "06 大卫对抗巨人广告",
   "group": "格式卡片",
-  "path": "docs/formats/06-大卫对抗巨人广告.md"
+  "path": "docs/formats/f06.md"
  },
  {
-  "slug": "07-宫格式静态图广告",
+  "slug": "f07",
   "title": "07 宫格式静态图广告",
   "group": "格式卡片",
-  "path": "docs/formats/07-宫格式静态图广告.md"
+  "path": "docs/formats/f07.md"
  },
  {
-  "slug": "08-员工内容-EGC",
+  "slug": "f08",
   "title": "08 员工内容（EGC）",
   "group": "格式卡片",
-  "path": "docs/formats/08-员工内容-EGC.md"
+  "path": "docs/formats/f08.md"
  },
  {
-  "slug": "09-创始人内容",
+  "slug": "f09",
   "title": "09 创始人内容",
   "group": "格式卡片",
-  "path": "docs/formats/09-创始人内容.md"
+  "path": "docs/formats/f09.md"
  },
  {
-  "slug": "10-纯文字广告",
+  "slug": "f10",
   "title": "10 纯文字广告",
   "group": "格式卡片",
-  "path": "docs/formats/10-纯文字广告.md"
+  "path": "docs/formats/f10.md"
  },
  {
-  "slug": "11-标注式广告",
+  "slug": "f11",
   "title": "11 标注式广告",
   "group": "格式卡片",
-  "path": "docs/formats/11-标注式广告.md"
+  "path": "docs/formats/f11.md"
  },
  {
-  "slug": "12-前后对比广告",
+  "slug": "f12",
   "title": "12 前后对比广告",
   "group": "格式卡片",
-  "path": "docs/formats/12-前后对比广告.md"
+  "path": "docs/formats/f12.md"
  },
  {
-  "slug": "13-进程展示广告",
+  "slug": "f13",
   "title": "13 进程展示广告",
   "group": "格式卡片",
-  "path": "docs/formats/13-进程展示广告.md"
+  "path": "docs/formats/f13.md"
  },
  {
-  "slug": "14-媒体报道广告",
+  "slug": "f14",
   "title": "14 媒体报道广告",
   "group": "格式卡片",
-  "path": "docs/formats/14-媒体报道广告.md"
+  "path": "docs/formats/f14.md"
  },
  {
-  "slug": "15-突发新闻式广告",
+  "slug": "f15",
   "title": "15 突发新闻式广告",
   "group": "格式卡片",
-  "path": "docs/formats/15-突发新闻式广告.md"
+  "path": "docs/formats/f15.md"
  },
  {
-  "slug": "16-推文与-Reddit-截图广告",
+  "slug": "f16",
   "title": "16 推文与 Reddit 截图广告",
   "group": "格式卡片",
-  "path": "docs/formats/16-推文与-Reddit-截图广告.md"
+  "path": "docs/formats/f16.md"
  },
  {
-  "slug": "17-评价静态图广告",
+  "slug": "f17",
   "title": "17 评价静态图广告",
   "group": "格式卡片",
-  "path": "docs/formats/17-评价静态图广告.md"
+  "path": "docs/formats/f17.md"
  },
  {
-  "slug": "18-清单体广告",
+  "slug": "f18",
   "title": "18 清单体广告",
   "group": "格式卡片",
-  "path": "docs/formats/18-清单体广告.md"
+  "path": "docs/formats/f18.md"
  },
  {
-  "slug": "19-标题式广告",
+  "slug": "f19",
   "title": "19 标题式广告",
   "group": "格式卡片",
-  "path": "docs/formats/19-标题式广告.md"
+  "path": "docs/formats/f19.md"
  },
  {
-  "slug": "20-数据型广告",
+  "slug": "f20",
   "title": "20 数据型广告",
   "group": "格式卡片",
-  "path": "docs/formats/20-数据型广告.md"
+  "path": "docs/formats/f20.md"
  },
  {
-  "slug": "21-我们对比他们",
+  "slug": "f21",
   "title": "21 我们对比他们",
   "group": "格式卡片",
-  "path": "docs/formats/21-我们对比他们.md"
+  "path": "docs/formats/f21.md"
  },
  {
-  "slug": "22-合作伙伴广告",
+  "slug": "f22",
   "title": "22 合作伙伴广告",
   "group": "格式卡片",
-  "path": "docs/formats/22-合作伙伴广告.md"
+  "path": "docs/formats/f22.md"
  },
  {
-  "slug": "23-颜值博主快拍式广告",
+  "slug": "f23",
   "title": "23 颜值博主快拍式广告",
   "group": "格式卡片",
-  "path": "docs/formats/23-颜值博主快拍式广告.md"
+  "path": "docs/formats/f23.md"
  },
  {
-  "slug": "24-创作者低保真静态图",
+  "slug": "f24",
   "title": "24 创作者低保真静态图",
   "group": "格式卡片",
-  "path": "docs/formats/24-创作者低保真静态图.md"
+  "path": "docs/formats/f24.md"
  },
  {
-  "slug": "25-权威背书广告",
+  "slug": "f25",
   "title": "25 权威背书广告",
   "group": "格式卡片",
-  "path": "docs/formats/25-权威背书广告.md"
+  "path": "docs/formats/f25.md"
  },
  {
-  "slug": "26-明星广告",
+  "slug": "f26",
   "title": "26 明星广告",
   "group": "格式卡片",
-  "path": "docs/formats/26-明星广告.md"
+  "path": "docs/formats/f26.md"
  },
  {
-  "slug": "27-疑虑化解广告",
+  "slug": "f27",
   "title": "27 疑虑化解广告",
   "group": "格式卡片",
-  "path": "docs/formats/27-疑虑化解广告.md"
+  "path": "docs/formats/f27.md"
  },
  {
-  "slug": "28-播客式广告",
+  "slug": "f28",
   "title": "28 播客式广告",
   "group": "格式卡片",
-  "path": "docs/formats/28-播客式广告.md"
+  "path": "docs/formats/f28.md"
  },
  {
-  "slug": "29-创始人来信静态图",
+  "slug": "f29",
   "title": "29 创始人来信静态图",
   "group": "格式卡片",
-  "path": "docs/formats/29-创始人来信静态图.md"
+  "path": "docs/formats/f29.md"
  },
  {
-  "slug": "30-AI-数字人广告",
+  "slug": "f30",
   "title": "30 AI 数字人广告",
   "group": "格式卡片",
-  "path": "docs/formats/30-AI-数字人广告.md"
+  "path": "docs/formats/f30.md"
  },
  {
-  "slug": "31-对话式广告",
+  "slug": "f31",
   "title": "31 对话式广告",
   "group": "格式卡片",
-  "path": "docs/formats/31-对话式广告.md"
+  "path": "docs/formats/f31.md"
  },
  {
-  "slug": "32-科普信息图广告",
+  "slug": "f32",
   "title": "32 科普信息图广告",
   "group": "格式卡片",
-  "path": "docs/formats/32-科普信息图广告.md"
+  "path": "docs/formats/f32.md"
  },
  {
-  "slug": "33-情绪板广告",
+  "slug": "f33",
   "title": "33 情绪板广告",
   "group": "格式卡片",
-  "path": "docs/formats/33-情绪板广告.md"
+  "path": "docs/formats/f33.md"
  },
  {
-  "slug": "34-AI-广告牌广告",
+  "slug": "f34",
   "title": "34 AI 广告牌广告",
   "group": "格式卡片",
-  "path": "docs/formats/34-AI-广告牌广告.md"
+  "path": "docs/formats/f34.md"
  },
  {
-  "slug": "35-丑广告-手写广告",
+  "slug": "f35",
   "title": "35 丑广告、手写广告",
   "group": "格式卡片",
-  "path": "docs/formats/35-丑广告-手写广告.md"
+  "path": "docs/formats/f35.md"
  },
  {
-  "slug": "36-仓库幕后广告",
+  "slug": "f36",
   "title": "36 仓库幕后广告",
   "group": "格式卡片",
-  "path": "docs/formats/36-仓库幕后广告.md"
+  "path": "docs/formats/f36.md"
  },
  {
-  "slug": "37-街头采访广告",
+  "slug": "f37",
   "title": "37 街头采访广告",
   "group": "格式卡片",
-  "path": "docs/formats/37-街头采访广告.md"
+  "path": "docs/formats/f37.md"
  },
  {
-  "slug": "38-视频销售信-VSL",
+  "slug": "f38",
   "title": "38 视频销售信（VSL）",
   "group": "格式卡片",
-  "path": "docs/formats/38-视频销售信-VSL.md"
+  "path": "docs/formats/f38.md"
  },
  {
-  "slug": "39-绿幕点评广告",
+  "slug": "f39",
   "title": "39 绿幕点评广告",
   "group": "格式卡片",
-  "path": "docs/formats/39-绿幕点评广告.md"
+  "path": "docs/formats/f39.md"
  },
  {
-  "slug": "40-评论回复广告",
+  "slug": "f40",
   "title": "40 评论回复广告",
   "group": "格式卡片",
-  "path": "docs/formats/40-评论回复广告.md"
+  "path": "docs/formats/f40.md"
  },
  {
-  "slug": "41-备忘录-系统界面广告",
+  "slug": "f41",
   "title": "41 备忘录、系统界面广告",
   "group": "格式卡片",
-  "path": "docs/formats/41-备忘录-系统界面广告.md"
+  "path": "docs/formats/f41.md"
  },
  {
-  "slug": "42-目录广告-动态商品广告",
+  "slug": "f42",
   "title": "42 目录广告、动态商品广告",
   "group": "格式卡片",
-  "path": "docs/formats/42-目录广告-动态商品广告.md"
+  "path": "docs/formats/f42.md"
  },
  {
-  "slug": "43-轮播广告",
+  "slug": "f43",
   "title": "43 轮播广告",
   "group": "格式卡片",
-  "path": "docs/formats/43-轮播广告.md"
+  "path": "docs/formats/f43.md"
  },
  {
-  "slug": "44-合拍反应-拼接式广告",
+  "slug": "f44",
   "title": "44 合拍反应、拼接式广告",
   "group": "格式卡片",
-  "path": "docs/formats/44-合拍反应-拼接式广告.md"
+  "path": "docs/formats/f44.md"
  },
  {
-  "slug": "45-ASMR-广告",
+  "slug": "f45",
   "title": "45 ASMR 广告",
   "group": "格式卡片",
-  "path": "docs/formats/45-ASMR-广告.md"
+  "path": "docs/formats/f45.md"
  },
  {
-  "slug": "46-常规-UGC-广告",
+  "slug": "f46",
   "title": "46 常规 UGC 广告",
   "group": "格式卡片",
-  "path": "docs/formats/46-常规-UGC-广告.md"
+  "path": "docs/formats/f46.md"
  },
  {
-  "slug": "47-跟我一起准备-我的一天",
+  "slug": "f47",
   "title": "47 跟我一起准备、我的一天",
   "group": "格式卡片",
-  "path": "docs/formats/47-跟我一起准备-我的一天.md"
+  "path": "docs/formats/f47.md"
  },
  {
-  "slug": "48-挑战固有观念广告",
+  "slug": "f48",
   "title": "48 挑战固有观念广告",
   "group": "格式卡片",
-  "path": "docs/formats/48-挑战固有观念广告.md"
+  "path": "docs/formats/f48.md"
  },
  {
   "slug": "whitepaper",
@@ -348,106 +348,106 @@
   "path": "docs/case/case-aurasunny-collar.md"
  },
  {
-  "slug": "00-首页",
+  "slug": "m00",
   "title": "00 首页",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/00-首页.md"
+  "path": "docs/method/m00.md"
  },
  {
-  "slug": "01-总纲-原则与参数分级",
+  "slug": "m01",
   "title": "01 总纲 原则与参数分级",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/01-总纲-原则与参数分级.md"
+  "path": "docs/method/m01.md"
  },
  {
-  "slug": "02-阶段1-市场与利基定位",
+  "slug": "m02",
   "title": "02 阶段1 市场与利基定位",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/02-阶段1-市场与利基定位.md"
+  "path": "docs/method/m02.md"
  },
  {
-  "slug": "03-阶段2-需求研究与选品",
+  "slug": "m03",
   "title": "03 阶段2 需求研究与选品",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/03-阶段2-需求研究与选品.md"
+  "path": "docs/method/m03.md"
  },
  {
-  "slug": "04-阶段3-产品验证",
+  "slug": "m04",
   "title": "04 阶段3 产品验证",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/04-阶段3-产品验证.md"
+  "path": "docs/method/m04.md"
  },
  {
-  "slug": "05-阶段4-供应链-定价与单位经济",
+  "slug": "m05",
   "title": "05 阶段4 供应链、定价与单位经济",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/05-阶段4-供应链-定价与单位经济.md"
+  "path": "docs/method/m05.md"
  },
  {
-  "slug": "06-阶段5-店铺与落地页",
+  "slug": "m06",
   "title": "06 阶段5 店铺与落地页",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/06-阶段5-店铺与落地页.md"
+  "path": "docs/method/m06.md"
  },
  {
-  "slug": "07-阶段6-创意策划与素材",
+  "slug": "m07",
   "title": "07 阶段6 创意策划与素材",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/07-阶段6-创意策划与素材.md"
+  "path": "docs/method/m07.md"
  },
  {
-  "slug": "08-阶段7-测试结构搭建",
+  "slug": "m08",
   "title": "08 阶段7 测试结构搭建",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/08-阶段7-测试结构搭建.md"
+  "path": "docs/method/m08.md"
  },
  {
-  "slug": "09-阶段8-测试判定与诊断",
+  "slug": "m09",
   "title": "09 阶段8 测试判定与诊断",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/09-阶段8-测试判定与诊断.md"
+  "path": "docs/method/m09.md"
  },
  {
-  "slug": "10-阶段9-扩量",
+  "slug": "m10",
   "title": "10 阶段9 扩量",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/10-阶段9-扩量.md"
+  "path": "docs/method/m10.md"
  },
  {
-  "slug": "11-阶段10-复盘与增长闭环",
+  "slug": "m11",
   "title": "11 阶段10 复盘与增长闭环",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/11-阶段10-复盘与增长闭环.md"
+  "path": "docs/method/m11.md"
  },
  {
-  "slug": "20-流程图合集",
+  "slug": "m20",
   "title": "20 流程图合集",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/20-流程图合集.md"
+  "path": "docs/method/m20.md"
  },
  {
-  "slug": "30-参数自检表",
+  "slug": "m30",
   "title": "30 参数自检表",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/30-参数自检表.md"
+  "path": "docs/method/m30.md"
  },
  {
-  "slug": "90-附录-图片索引与核查记录",
+  "slug": "m90",
   "title": "90 附录 图片索引与核查记录",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/90-附录-图片索引与核查记录.md"
+  "path": "docs/method/m90.md"
  },
  {
-  "slug": "91-附录-截图逐张提取",
+  "slug": "m91",
   "title": "91 附录 截图逐张提取",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/91-附录-截图逐张提取.md"
+  "path": "docs/method/m91.md"
  },
  {
-  "slug": "92-附录-术语表",
+  "slug": "m92",
   "title": "92 附录 术语表",
   "group": "执行方法论（10 阶段）",
-  "path": "docs/method/92-附录-术语表.md"
+  "path": "docs/method/m92.md"
  },
  {
   "slug": "skill-ad-angle-breakdown",

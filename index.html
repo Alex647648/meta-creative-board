@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meta 创意作战看板</title>
+<meta name="claude:search" content="Meta（Facebook / Instagram）广告创意格式的交互式看板。48 种创意格式按 S 到 F 分级，每种格式有 9:16 版式示意、原视频示例截图、可直接播放的讲解视频片段、Meta 广告资料库里仍在投放的真实样本（鼠标悬停显示投放起始日、已投天数、版本数等数据），以及完整的电商选品到投放方法论、白皮书、术语表和案例文档。类似一个广告创意资料库加数据仪表盘。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8542f'/%3E%3Cpath d='M9 22V10h3.2l3.8 7 3.8-7H23v12h-2.6v-8l-4.4 8-4.4-8v8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/css/app.css">
+<style>@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="logo">M</span><span><b>Meta 创意作战看板</b><small>48 种创意格式 · 分级 · 样本 · 方法论</small></span></a>
+  <nav class="nav" id="nav">
+    <a href="#home">总览</a>
+    <a href="#board">分级看板</a>
+    <a href="#video">视频拆解</a>
+    <a href="#ads">实投样本</a>
+    <a href="#frames">视频素材</a>
+    <a href="#system">创意体系</a>
+    <a href="#docs">文档库</a>
+  </nav>
+  <div class="tools">
+    <input id="q" class="search" type="search" placeholder="搜索格式、品牌、文档…" aria-label="搜索">
+    <button id="theme" class="icon-btn" aria-label="切换深浅色" title="切换深浅色">◐</button>
+    <a class="icon-btn gh" id="gh-link" href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub 仓库" hidden>GitHub</a>
+  </div>
+</header>
+
+<main id="app" class="app"><div class="loading">正在加载数据…</div></main>
+
+<footer class="foot">
+  <span>数据来源：Dara Denney《I Ranked 51 Meta Ad Creative Types (Tier List)》（2026-08-13）；Meta 广告资料库（美国，2026-10-29 截取）。等级与评语为中文整理，示意图为版式草图，不是真实广告。</span>
+  <span id="foot-right"></span>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<div id="drawer-bg" class="drawer-bg" hidden></div>
+<aside id="drawer" class="drawer" hidden aria-label="格式详情"></aside>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true">
+  <div class="modal-box" id="modal-box"></div>
+</div>
+
+<script src="assets/js/vendor/marked.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

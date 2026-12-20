@@ -386,6 +386,8 @@ function renderMd(md, doc) {
   md = md.replace(/\[\[([^\]|]+?)(?:\|([^\]]+))?\]\]/g, (m, n, a) => { const i = findDoc(n); const t = esc(a || n); return i >= 0 ? `<a class="wl" href="#doc-${i}">${t}</a>` : t; });
   // 相对 .md 链接
   md = md.replace(/\]\(([^)]+?)\.md\)/g, (m, n) => { const i = findDoc(decodeURIComponent(n).split("/").pop()); return i >= 0 ? `](#doc-${i})` : `](#docs)`; });
+  // 流程图合集：mermaid 源码用已渲染好的 PNG 展示，源码折叠
+  if (doc.slug === "m20") { const figs = ["fig1-overview", "fig2-funnel", "fig3-script", "fig4-account", "fig5-timeline", "fig6-decision", "fig7-scaling"]; let i = 0; md = md.replace(/```mermaid\n([\s\S]*?)```/g, (m, code) => { const f = figs[i++]; return `<img src="media/method/${f}.png" alt="流程图 ${i}" loading="lazy" data-zoom="media/method/${f}.png" data-cap="流程图 ${i}">\n\n<details><summary>Mermaid 源码</summary>\n\n\`\`\`text\n${code}\`\`\`\n\n</details>`; }); }
   // callout
   md = md.replace(/^> \[!(\w+)\]\s*(.*)$/gm, (m, k, t) => `> <b>${esc(t || k)}</b>`);
   // 普通图片相对路径

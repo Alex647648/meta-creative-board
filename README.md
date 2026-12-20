@@ -11,6 +11,8 @@
 
 ## 在线访问
 
+**https://alex647648.github.io/meta-creative-board/**
+
 部署在 GitHub Pages：仓库 **Settings → Pages → Source: Deploy from a branch → `main` / `(root)`**，保存后 1–2 分钟即可通过 `https://<用户名>.github.io/<仓库名>/` 访问。
 
 > 视频播放依赖 YouTube 官方嵌入播放器，需要能访问 youtube-nocookie.com。实投样本的视频素材受 Meta 平台限制，不能下载或内嵌，页面提供“在资料库播放”直达按钮。
@@ -18,8 +20,8 @@
 ## 本地运行
 
 ```bash
-git clone <本仓库>
-cd <仓库目录>
+git clone https://github.com/Alex647648/meta-creative-board.git
+cd meta-creative-board
 python3 -m http.server 8080
 # 打开 http://localhost:8080
 ```

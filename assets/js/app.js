@@ -2,7 +2,7 @@
 (() => {
 "use strict";
 const VID = "KmbEjy0UBT8";
-const SNAP = new Date(2026, 9, 29); // 资料库截取日
+const SNAP = new Date(2026, 11, 20); // 资料库复核日
 const TIERS = [
   ["S", "S 级", "几乎总能长成扩量爆款"],
   ["A", "A 级", "常能扩量，对执行要求高"],
@@ -89,7 +89,7 @@ function adTip(r, d) {
     ["格式", `${esc(d.zh)}（${esc(d.tier)} 级）`],
     ["资料库编号", `<span class="mono">${r.id}</span>`],
     ["开始投放", `<span class="mono">${r.st}</span>`],
-    ["已投放", `<b style="color:inherit">${r.days} 天</b>（约 ${months(r.days)} 个月，截至 2026-10-29）`],
+    ["已投放", `<b style="color:inherit">${r.days} 天</b>（约 ${months(r.days)} 个月，截至 2026-12-20）`],
     ["创意复用", verTxt(r.v)],
     ["形式匹配", r.q === "ok" ? "匹配该格式" : "近似（仅部分特征吻合）"],
     ["备注", esc(r.note)],
@@ -306,7 +306,7 @@ function renderAds() {
   list.sort((a, b) => adSort === "days" ? b.days - a.days : adSort === "tier" ? "SABCDEFU".indexOf(TIER_KEY(a.d.tier)) - "SABCDEFU".indexOf(TIER_KEY(b.d.tier)) : (+b.v || 0) - (+a.v || 0));
   const total = ADS.reduce((s, r) => s + r.days, 0);
   app.innerHTML = `
-  <div class="page-h"><div><div class="eyebrow">Ad Library Samples</div><h1>实投样本</h1><p>Meta 广告资料库（美国、投放中、按展示次数排序）里实搜到的 ${ADS.length} 条真实广告，2026-10-29 截取。资料库不公开花费，这里用三个可见信号近似“效果好”：排序靠前、起投早且仍在投、同一创意被多条广告复用。悬停卡片看完整数据；视频素材需在资料库内播放。</p></div>
+  <div class="page-h"><div><div class="eyebrow">Ad Library Samples</div><h1>实投样本</h1><p>Meta 广告资料库（美国、投放中、按展示次数排序）里实搜到的 ${ADS.length} 条真实广告，2026-10-29 首次截取、2026-12-20 逐条复核（剔除已下线、已停投与形式只近似的样本，补入起投 ≥ 90 天且仍在投放的严格匹配样本）。资料库不公开花费，这里用三个可见信号近似“效果好”：排序靠前、起投早且仍在投、同一创意被多条广告复用。悬停卡片看完整数据；视频素材需在资料库内播放。</p></div>
     <div class="stats" style="grid-template-columns:repeat(3,auto);gap:8px">${stat(ADS.length, "条样本", "")}${stat(Math.round(total / ADS.length), "平均已投天数", "")}${stat(Math.max(...ADS.map(r => r.days)), "最长已投天数", "")}</div></div>
   <div class="filters">${chips("tier", ["全部", ...TIERS.map(t => t[0])])}<div class="frow"><span class="flabel">排序</span>${[["days", "已投天数"], ["tier", "等级"], ["v", "创意复用"]].map(([k, l]) => `<button class="chip ${adSort === k ? "on" : ""}" data-sort="${k}">${l}</button>`).join("")}</div><span class="count">显示 ${list.length} / ${ADS.length}</span></div>
   <div class="ad-grid">${list.map(r => adCard(r, r.d)).join("")}</div>`;

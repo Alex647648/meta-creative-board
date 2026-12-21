@@ -305,9 +305,7 @@
    "h": "大牌不想让你知道的事",
    "s": "以小博大"
   },
-  "ex": [
-   "media/frames/06-david-goliath-1.jpg"
-  ],
+  "ex": [],
   "lib": [
    {
     "f": "media/ads/06-david-goliath-2948679801987187.png",
@@ -902,7 +900,6 @@
    "s": "评价"
   },
   "ex": [
-   "media/frames/17-testimonial-static-1.jpg",
    "media/frames/17-testimonial-static-2.jpg"
   ],
   "lib": [
@@ -1134,7 +1131,8 @@
   },
   "ex": [
    "media/frames/21-us-vs-them-1.jpg",
-   "media/frames/21-us-vs-them-2.jpg"
+   "media/frames/21-us-vs-them-2.jpg",
+   "media/frames/21-us-vs-them-3.jpg"
   ],
   "lib": [],
   "libq": "vs",
@@ -1183,8 +1181,7 @@
    "s": "合作伙伴"
   },
   "ex": [
-   "media/frames/22-partnership-1.jpg",
-   "media/frames/22-partnership-2.jpg"
+   "media/frames/22-partnership-1.jpg"
   ],
   "lib": [
    {
@@ -1722,8 +1719,7 @@
   },
   "ex": [
    "media/frames/32-infographic-1.jpg",
-   "media/frames/32-infographic-2.jpg",
-   "media/frames/32-infographic-3.jpg"
+   "media/frames/32-infographic-2.jpg"
   ],
   "lib": [],
   "libq": "how it works",
@@ -2137,7 +2133,7 @@
   },
   "ex": [
    "media/frames/40-comment-reply-1.jpg",
-   "media/frames/40-comment-reply-2.jpg"
+   "media/frames/40-comment-reply-3.jpg"
   ],
   "lib": [
    {
@@ -2585,8 +2581,6 @@
    "s": "挑战观念"
   },
   "ex": [
-   "media/frames/48-challenging-beliefs-1.jpg",
-   "media/frames/48-challenging-beliefs-2.jpg",
    "media/frames/48-challenging-beliefs-3.jpg"
   ],
   "lib": [],

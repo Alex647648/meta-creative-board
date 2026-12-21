@@ -139,7 +139,7 @@ function renderHome() {
     <div class="stats">
       ${stat(DATA.length, "创意格式", "按 S–F 分级，另有 2 个未定级", `<h4>格式分布</h4>${TIERS.map(t => `${t[1]} ${(byTier[t[0]] || []).length} 个`).join("<br>")}`)}
       ${stat(DATA.filter(d => /^视频/.test(d.medium)).length, "视频格式", `静态图 ${DATA.filter(d => /静态/.test(d.medium)).length} 个`, `<h4>按形式</h4>${countBy(DATA, d => d.medium)}`)}
-      ${stat(FRAMES.length, "视频示例截图", "47 个格式有截图（明星广告除外）", `<h4>截图</h4>来自原视频中作者展示的示例广告，按 9:16 完整保留。<br>明星广告一格因示例均为明星肖像不收录。`)}
+      ${stat(FRAMES.length, "视频示例截图", `${DATA.filter(d => d.ex.length).length} 个格式有截图`, `<h4>截图</h4>来自原视频中作者展示的示例广告，按 9:16 完整保留。<br>明星广告一格因示例均为明星肖像不收录；2026-12-20 逐格复核，剔除了与格式不符的截图并把误归的截图移到正确格式。`)}
       ${stat(ADS.length, "实投样本", `${new Set(ADS.map(a => a.d.n)).size} 个格式有样本`, `<h4>实投样本</h4>Meta 广告资料库 · 美国 · 投放中 · 按展示次数排序<br>最长已投 ${adsSorted[0].days} 天（${esc(adsSorted[0].adv)}）<br>“匹配” ${ADS.filter(a => a.q === "ok").length} 条，“近似” ${ADS.filter(a => a.q !== "ok").length} 条`)}
       ${stat(DOCS.length, "文档", "体系 · 格式卡片 · 白皮书 · 方法论", `<h4>文档</h4>${countBy(DOCS, d => d.group)}`)}
       ${stat(10, "执行阶段", "从选品到扩量的 SOP", `<h4>电商选品到投放执行方法论</h4>市场定位 → 选品 → 验证 → 定价 → 店铺 → 创意 → 测试结构 → 判定 → 扩量 → 复盘`)}
@@ -215,7 +215,7 @@ function renderBoard() {
 function card(d) {
   const t = TIER_KEY(d.tier);
   const dots = [1, 2, 3].map(i => `<i class="${i <= d.cx ? "on" : ""}"></i>`).join("");
-  const ex = d.ex.length ? `<img src="${d.ex[0]}" alt="${esc(d.zh)} 示例" loading="lazy" decoding="async">${d.ex.length > 1 ? `<span class="exc">+${d.ex.length - 1}</span>` : ""}` : `<span class="exn">示例均为明星肖像，未收录截图</span>`;
+  const ex = d.ex.length ? `<img src="${d.ex[0]}" alt="${esc(d.zh)} 示例" loading="lazy" decoding="async">${d.ex.length > 1 ? `<span class="exc">+${d.ex.length - 1}</span>` : ""}` : `<span class="exn">${d.n === 26 ? "示例均为明星肖像，未收录截图" : "视频中仅有讲解画面，无可截取的广告示例"}</span>`;
   return `<div class="card" data-open="${d.n}" tabindex="0" role="button" aria-label="${esc(d.zh)}，${esc(d.tier)} 级" data-tip="${esc(fmtTip(d))}">
     <div class="vis"><span class="pl">版式示意</span><span class="pl">视频示例</span>
       <div class="mkw"><img src="${d.mockimg}" alt="" loading="lazy" decoding="async"></div>

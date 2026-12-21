@@ -123,7 +123,7 @@ addEventListener("hashchange", route);
 function renderHome() {
   const byTier = {}; DATA.forEach(d => { const k = TIER_KEY(d.tier); (byTier[k] = byTier[k] || []).push(d); });
   const adsSorted = [...ADS].sort((a, b) => b.days - a.days);
-  const tops = DATA.filter(d => /^[SA]$/.test(d.tier));
+  const tops = DATA.filter(d => /^[SA]$/.test(d.tier)).sort((a, b) => (a.tier === b.tier ? a.n - b.n : a.tier === "S" ? -1 : 1));
   app.innerHTML = `
   <section class="hero">
     <div class="big">
@@ -155,7 +155,7 @@ function renderHome() {
     <div class="panel">
       <h2>投放最久的实投样本</h2>
       <p class="muted small" style="margin:0 0 10px">资料库不公开花费，这里用“仍在投放的天数 + 创意复用次数”近似广告效果。悬停查看完整数据。</p>
-      <div class="list">${adsSorted.slice(0, 8).map(r => `<a class="it" href="#f-${r.d.n}" data-tip="${esc(adTip(r, r.d))}"><img class="thumb sq" src="${r.f}" alt="" loading="lazy" style="object-fit:cover;object-position:top"><span><span class="ti">${esc(r.adv)}</span><br><span class="su">${esc(r.d.zh)} · ${r.st} 起 · ${verTxt(r.v)}</span></span><span class="mono" style="font-weight:700">${r.days} 天</span></a>`).join("")}</div>
+      <div class="list">${adsSorted.slice(0, 8).map(r => `<a class="it" href="#f-${r.d.n}" data-tip="${esc(adTip(r, r.d))}"><img class="thumb sq" src="${r.f}" alt="" loading="lazy" style="object-fit:contain;background:#fff;object-position:top"><span><span class="ti">${esc(r.adv)}</span><br><span class="su">${esc(r.d.zh)} · ${r.st} 起 · ${verTxt(r.v)}</span></span><span class="mono" style="font-weight:700">${r.days} 天</span></a>`).join("")}</div>
       <div style="margin-top:10px"><a class="btn sm" href="#ads">查看全部 ${ADS.length} 条实投样本</a></div>
     </div>
   </section>
